@@ -1,0 +1,87 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Oswald:wght@500;600;700&display=swap");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css");
+@import "tailwindcss";
+
+:root {
+  --primary: #1b322e;
+  --secondary: #19322f;
+  --accent: #d8272d;
+  --bg-light: #ffffff;
+  --text-active: #d8272d;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 15.3px;
+  color: #000;
+  background-color: var(--bg-light);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.oregon {
+  font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: #fff;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  transition: background-color 0.3s ease;
+}
+.btn-primary:hover {
+  background-color: #b21f25;
+}
+
+.btn-secondary {
+  background-color: #000;
+  color: #fff;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  transition: background-color 0.3s ease;
+}
+.btn-secondary:hover {
+  background-color: #333;
+}
+
+.product-img-wrapper img {
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.product-card:hover .product-img-wrapper img {
+  transform: scale(1.1) translateY(-5%);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.header-link-hover {
+  position: relative;
+}
+.header-link-hover::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--accent);
+  transition: width 0.3s ease;
+}
+.header-link-hover:hover::after {
+  width: 100%;
+}
+.header-link-active::after {
+  width: 100%;
+}

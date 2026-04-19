@@ -1,36 +1,144 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
+# === Dependencies ===
+**/node_modules
+frontend/node_modules
+**/.pnp
+.pnp.*
+**/.yarn/*
+frontend/.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
 
-# testing
-/coverage
+# === Package Managers ===
+**/package-lock.json
+frontend/package-lock.json
+**/yarn.lock
+frontend/yarn.lock
+**/pnpm-lock.yaml
+frontend/pnpm-lock.yaml
+**/bun.lockb
+frontend/bun.lockb
 
-# next.js
-/.next/
-/out/
+# === Testing ===
+**/coverage
+frontend/coverage
+**/.nyc_output
+frontend/.nyc_output
+*.lcov
 
-# production
-/build
+# === Next.js ===
+**/.next/
+frontend/.next/
+**/out/
+frontend/out/
 
-# misc
+# === Production ===
+**/build
+frontend/build
+**/dist
+frontend/dist
+
+# === Misc ===
 .DS_Store
 *.pem
+Thumbs.db
 
-# debug
+# === Debug ===
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+.pnpm-debug.log*
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
 
-# local env files
-.env*.local
+# === Environment Files ===
 .env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env*.local
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.development.local
+frontend/.env.test
+frontend/.env.test.local
+frontend/.env.production
+frontend/.env.production.local
+frontend/.env*.local
 
-# vercel
+# === Vercel ===
 .vercel
+frontend/.vercel
 
-# typescript
+# === TypeScript ===
 *.tsbuildinfo
 next-env.d.ts
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# === IDE & Editors ===
+## VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+## JetBrains (WebStorm, IntelliJ, etc)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+## Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+## Vim/Neovim
+*.swp
+*.swo
+*~
+.netrwhist
+
+## Emacs
+*~
+#*#
+.#*
+
+# === Local Development ===
+*.local
+docker-compose.override.yml
+
+# === Cache ===
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.rpt2_cache/
+frontend/.cache/
+frontend/.eslintcache
+frontend/.stylelintcache
+
+# === Logs ===
+logs/
+*.log
+
+# === Temporary Files ===
+tmp/
+temp/
+*.tmp
+.aidesigner/*
+!.aidesigner/.gitkeep
